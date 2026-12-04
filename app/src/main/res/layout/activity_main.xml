@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:orientation="vertical"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+    <ImageView
+        android:id="@+id/obrazek"
+        android:layout_height="wrap_content"
+        android:layout_width="match_parent"
+        android:src="@drawable/obraz1"
+        android:gravity="center"/>
+    <TextView
+        android:id="@+id/pytanie"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+    <RadioGroup
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+        <RadioButton
+            android:id="@+id/odp1"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="odp1"/>
+        <RadioButton
+            android:id="@+id/odp2"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="odp2"/>
+        <RadioButton
+            android:id="@+id/odp3"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="odp3"/>
+
+    </RadioGroup>
+    <Button
+        android:id="@+id/btn_sprawdz_odp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Dalej"
+        android:layout_gravity="center"/>
+
+
+</LinearLayout>
